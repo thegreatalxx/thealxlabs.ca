@@ -11,6 +11,8 @@
   <link rel="canonical" href="https://thealxlabs.ca/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="author" href="/humans.txt">
+  <link rel="alternate" type="application/atom+xml" title="TheAlxLabs notes" href="/feed.xml">
   <link rel="preload" href="/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 
@@ -24,6 +26,25 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The thealxlabs door, and the line: An independent lab in Toronto building native, private, open-source tools.">
   <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Read by search engines, never run: the CSP blocks scripts, and this isn't one. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "TheAlxLabs",
+    "url": "https://thealxlabs.ca/",
+    "logo": "https://thealxlabs.ca/apple-touch-icon.png",
+    "email": "alex@thealxlabs.ca",
+    "description": "An independent lab in Toronto building native, private, open-source tools.",
+    "location": { "@type": "Place", "name": "Toronto, Canada" },
+    "sameAs": [
+      "https://github.com/thegreatalxx",
+      "https://x.com/thealxlabs",
+      "https://instagram.com/thealxlabs"
+    ]
+  }
+  </script>
 </head>
 <body>
   <header>
@@ -33,22 +54,83 @@
   <main>
     <p>TheAlxLabs is an independent lab in Toronto building native, private, open-source tools.</p>
 
-    <section class="work" aria-label="Work">
+    <p class="now"><span class="label">Now</span> Getting Kept ready to launch. <a href="mailto:alex@thealxlabs.ca?subject=Kept%20launch">Get an email when it ships</a>.</p>
+
+    <section class="work" aria-labelledby="work">
+      <h2 class="label" id="work">Work</h2>
       <ol role="list">
         <li>
           <a class="row" href="https://kept.computer">
             <span class="num">01</span>
-            <h2 class="title">Kept<span class="arrow" aria-hidden="true">↗</span></h2>
+            <h3 class="title">Kept<span class="arrow" aria-hidden="true">↗</span></h3>
             <p class="line">Cited answers from your team’s docs, on a Mac you own.</p>
             <p class="status">pre-launch</p>
           </a>
         </li>
         <li>
-          <a class="row" href="https://github.com/thegreatalxx">
+          <a class="row" href="https://github.com/thegreatalxx/Mono-macOS">
             <span class="num">02</span>
-            <h2 class="title">Dev tools<span class="arrow" aria-hidden="true">↗</span></h2>
+            <h3 class="title">Mono<span class="arrow" aria-hidden="true">↗</span></h3>
+            <p class="line">A plain timer and stopwatch for the Mac menu bar and iPad.</p>
+            <p class="status">v1.0</p>
+          </a>
+        </li>
+        <li>
+          <a class="row" href="https://github.com/thegreatalxx/echo-cave">
+            <span class="num">03</span>
+            <h3 class="title">Echo Cave<span class="arrow" aria-hidden="true">↗</span></h3>
+            <p class="line">A 3D sonar game that fits in a 2.9&nbsp;KB link.</p>
+            <p class="status">playable</p>
+          </a>
+        </li>
+        <li>
+          <a class="row" href="https://github.com/thegreatalxx">
+            <span class="num">04</span>
+            <h3 class="title">Dev tools<span class="arrow" aria-hidden="true">↗</span></h3>
             <p class="line">Semantic search and AI tools for the terminal.</p>
             <p class="status">ongoing</p>
+          </a>
+        </li>
+      </ol>
+
+      <details class="earlier">
+        <summary>Earlier</summary>
+        <ol role="list">
+          <li>
+            <a class="row" href="https://github.com/thegreatalxx/aether-weather">
+              <span class="num">—</span>
+              <h3 class="title">Aether<span class="arrow" aria-hidden="true">↗</span></h3>
+              <p class="line">Weather in black and white, with nothing else on the screen.</p>
+              <p class="status">2026</p>
+            </a>
+          </li>
+          <li>
+            <a class="row" href="https://github.com/thegreatalxx/aethr-gtk-theme">
+              <span class="num">—</span>
+              <h3 class="title">Aethr GTK<span class="arrow" aria-hidden="true">↗</span></h3>
+              <p class="line">A black and white theme for GNOME.</p>
+              <p class="status">2026</p>
+            </a>
+          </li>
+          <li>
+            <a class="row" href="https://github.com/thegreatalxx/terminal-exif-viewer">
+              <span class="num">—</span>
+              <h3 class="title">EXIF viewer<span class="arrow" aria-hidden="true">↗</span></h3>
+              <p class="line">Reads a photo’s camera data in the terminal.</p>
+              <p class="status">archived</p>
+            </a>
+          </li>
+        </ol>
+      </details>
+    </section>
+
+    <section class="notes" aria-labelledby="notes">
+      <h2 class="label" id="notes"><a href="/notes">Notes</a></h2>
+      <ol role="list">
+        <li>
+          <a class="row note" href="/notes/how-this-site-is-built">
+            <time class="num" datetime="2026-12-03">Dec 3</time>
+            <h3 class="title">How this site is built<span class="arrow" aria-hidden="true">→</span></h3>
           </a>
         </li>
       </ol>
@@ -58,11 +140,11 @@
   <footer>
     <ul class="links" role="list">
       <li><a href="mailto:alex@thealxlabs.ca">alex@thealxlabs.ca</a></li>
-      <li><a href="https://github.com/thegreatalxx">github</a></li>
-      <li><a href="https://x.com/thealxlabs">x</a></li>
-      <li><a href="https://instagram.com/thealxlabs">instagram</a></li>
+      <li><a href="https://github.com/thegreatalxx" rel="me">github</a></li>
+      <li><a href="https://x.com/thealxlabs" rel="me">x</a></li>
+      <li><a href="https://instagram.com/thealxlabs" rel="me">instagram</a></li>
     </ul>
-    <p>© TheAlxLabs</p>
+    <p>© TheAlxLabs · <a href="/about">about</a> · <a href="/feed.xml">feed</a> · <code>curl -L thealxlabs.ca</code></p>
   </footer>
 </body>
 </html>

@@ -1,0 +1,11 @@
+/* LAB */
+  TheAlxLabs, Toronto, Canada
+  Site: https://thealxlabs.ca
+  GitHub: https://github.com/thegreatalxx
+
+/* SITE */
+  Last update: 2026-12-03
+  Standards: HTML, CSS. No JavaScript.
+  Type: Geist and Geist Mono, by Vercel (SIL Open Font License)
+  Hosting: Vercel
+  Source: https://github.com/thegreatalxx/thealxlabs.ca

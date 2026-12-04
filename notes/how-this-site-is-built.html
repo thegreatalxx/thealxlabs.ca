@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How this site is built · TheAlxLabs</title>
+  <meta name="description" content="Two colours, one stylesheet, no JavaScript and no build step. And a version for the terminal.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0A0A0A">
+  <link rel="canonical" href="https://thealxlabs.ca/notes/how-this-site-is-built">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="application/atom+xml" title="TheAlxLabs notes" href="/feed.xml">
+  <link rel="preload" href="/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="TheAlxLabs">
+  <meta property="og:title" content="How this site is built">
+  <meta property="og:description" content="Two colours, one stylesheet, no JavaScript and no build step. And a version for the terminal.">
+  <meta property="og:url" content="https://thealxlabs.ca/notes/how-this-site-is-built">
+  <meta property="og:image" content="https://thealxlabs.ca/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <header>
+    <a class="back" href="/"><svg class="door" viewBox="0 0 100 100" width="80" height="80" role="img" aria-label="TheAlxLabs, home"><path fill="currentColor" fill-rule="evenodd" d="M16 90V48A34 34 0 0 1 84 48V90ZM42 90V60H58V90Z"/></svg></a>
+  </header>
+
+  <main>
+    <article class="prose">
+      <h1>How this site is built</h1>
+      <p class="meta"><time datetime="2026-12-03">3 December 2026</time></p>
+
+      <p>A lab that makes private tools should have a site that doesn’t watch you. So this one is a few HTML files, one stylesheet and two fonts, and nothing else.</p>
+
+      <h2>No JavaScript</h2>
+      <p>The browser gets no scripts at all. The list of earlier work folds open with a plain <code>&lt;details&gt;</code> element, and the dark version comes from your system setting, not a toggle.</p>
+      <p>A Content-Security-Policy header makes that a rule rather than a habit. It lets the page load only its own styles, fonts and images, so an analytics script or an embedded post would be blocked and break visibly.</p>
+
+      <h2>No build step</h2>
+      <p>What’s in the repository is what’s served. There is no framework, no bundler and nothing to install, and the whole stylesheet is short enough to read in one sitting.</p>
+
+      <h2>Two colours</h2>
+      <p>Ink and paper, which swap places in dark mode. The grey is a mix of the two, picked to stay readable on either. The type is Geist, with Geist Mono for numbers, dates and statuses.</p>
+
+      <h2>A version for the terminal</h2>
+      <p>Ask for the site from a terminal and you get it as plain text, door included:</p>
+      <pre><code>curl -L thealxlabs.ca</code></pre>
+      <p>A few lines of middleware check whether the request comes from curl, wget, HTTPie or xh. Everyone else gets the HTML.</p>
+
+      <h2>No tracking</h2>
+      <p>There are no analytics, no cookies and no requests to any other domain. Open your browser’s network panel and reload: every request goes to thealxlabs.ca.</p>
+    </article>
+  </main>
+
+  <footer>
+    <ul class="links" role="list">
+      <li><a href="/notes">notes</a></li>
+      <li><a href="/">thealxlabs.ca</a></li>
+      <li><a href="/feed.xml">feed</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by hand. For each new note, add an <entry> at the top and move <updated> to its date. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>TheAlxLabs notes</title>
+  <subtitle>An independent lab in Toronto building native, private, open-source tools.</subtitle>
+  <link href="https://thealxlabs.ca/notes"/>
+  <link rel="self" href="https://thealxlabs.ca/feed.xml"/>
+  <id>https://thealxlabs.ca/notes</id>
+  <updated>2026-12-03T12:00:00-05:00</updated>
+  <author><name>TheAlxLabs</name><email>alex@thealxlabs.ca</email></author>
+  <icon>https://thealxlabs.ca/apple-touch-icon.png</icon>
+
+  <entry>
+    <title>How this site is built</title>
+    <link href="https://thealxlabs.ca/notes/how-this-site-is-built"/>
+    <id>https://thealxlabs.ca/notes/how-this-site-is-built</id>
+    <published>2026-12-03T12:00:00-05:00</published>
+    <updated>2026-12-03T12:00:00-05:00</updated>
+    <summary>Two colours, one stylesheet, no JavaScript and no build step. And a version for the terminal.</summary>
+  </entry>
+</feed>

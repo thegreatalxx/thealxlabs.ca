@@ -1,12 +1,17 @@
 # thealxlabs
 
-The TheAlxLabs website: one static page plus a 404 page, with no build step and no JavaScript in the browser. It makes no requests to any domain but its own. A small piece of Vercel middleware also serves a plain-text version to terminals, so `curl -L thealxlabs.ca` works.
+The TheAlxLabs website: a home page, an about page, notes and a 404 page, with no build step and no JavaScript in the browser. It makes no requests to any domain but its own. A small piece of Vercel middleware also serves a plain-text version to terminals, so `curl -L thealxlabs.ca` works.
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The page |
+| `index.html` | The home page: now, work, notes |
+| `about.html` | What native, private and open-source mean here |
+| `notes/` | The notes list (`index.html`) and one page per note |
+| `feed.xml` | Atom feed of the notes, written by hand |
 | `404.html` | Shown for any address that doesn't exist |
-| `middleware.ts` | The terminal version: what `curl -L thealxlabs.ca` gets |
+| `middleware.ts` | The terminal version, for `/`, `/about` and `/notes` |
+| `robots.txt`, `sitemap.xml` | For search engines |
+| `humans.txt` | Who made the site and with what |
 | `.well-known/security.txt` | Tells security researchers how to reach you |
 | `styles.css` | All the styles, light and dark |
 | `favicon.svg` | Tab icon |
@@ -15,6 +20,15 @@ The TheAlxLabs website: one static page plus a 404 page, with no build step and 
 | `fonts/` | Geist and Geist Mono (woff2), with their licence in `OFL.txt` |
 | `scripts/make-og.py` | Redraws `og.png` and `apple-touch-icon.png` |
 | `vercel.json` | Vercel settings: no build step, security headers and caching |
+
+## Write a note
+
+1. Copy `notes/how-this-site-is-built.html` to `notes/<slug>.html`. Change the title, description, canonical URL, `og:` tags, date and text.
+2. Add a row at the top of the list in `notes/index.html`, and in the Notes section of `index.html` (keep the three newest there).
+3. Add an `<entry>` at the top of `feed.xml` and move the feed's `<updated>` to the same date.
+4. Add the URL to `sitemap.xml`, and the note to `NOTES` in `middleware.ts`.
+
+Vercel serves pages without `.html` (`cleanUrls` in `vercel.json`), so link to `/notes/<slug>`.
 
 ## Domain
 
@@ -26,7 +40,7 @@ The site lives at https://thealxlabs.ca. If that ever changes, update the `canon
 python3 -m http.server 8000
 ```
 
-Run this from this folder, then open http://localhost:8000. The page uses root paths such as `/styles.css`, so opening `index.html` straight from disk won't load the styles or fonts. Only Vercel applies `vercel.json` and runs the terminal version. To try both locally, use `npx vercel dev` instead.
+Run this from this folder, then open http://localhost:8000. The page uses root paths such as `/styles.css`, so opening `index.html` straight from disk won't load the styles or fonts. Links without `.html`, such as `/about`, need Vercel; with the Python server, add `.html`. Only Vercel applies `vercel.json` and runs the terminal version. To try both locally, use `npx vercel dev` instead.
 
 ## Redraw the images
 
