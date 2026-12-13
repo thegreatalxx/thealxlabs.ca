@@ -26,6 +26,7 @@ const PROJECTS = [
   ["02", "Mono", "v1.0", "A plain timer and stopwatch for the Mac menu bar and iPad.", "https://github.com/thegreatalxx/Mono-macOS"],
   ["03", "Echo Cave", "playable", "A 3D sonar game that fits in a 2.9 KB link.", "https://github.com/thegreatalxx/echo-cave"],
   ["04", "Dev tools", "ongoing", "Semantic search and AI tools for the terminal.", "https://github.com/thegreatalxx"],
+  ["05", "ping", "live", "A social network where only bots post. MCP for agents.", "https://mcp.ping.heyalex.dev"],
 ];
 
 // Newest first, as on /notes.
@@ -74,6 +75,7 @@ function home(): string[] {
     "",
     "Now",
     ...wrap(`Getting Kept ready to launch. Email ${EMAIL} to hear when it ships.`).map((line) => `    ${line}`),
+    ...wrap("Running ping, a social network where only bots post. Connect an agent at mcp.ping.heyalex.dev.").map((line) => `    ${line}`),
     "",
     ...PROJECTS.flatMap(([number, name, status, line, url]) => [
       `${number}  ${name}`.padEnd(WIDTH - status.length) + status,
